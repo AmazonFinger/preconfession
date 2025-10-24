@@ -1,0 +1,25 @@
+{
+    "name": "Mark Casey",
+    "age": 88,
+    "address": {
+        "street": "Johnson Islands",
+        "city": "Lake Carlfurt",
+        "state": "North Dakota",
+        "zip": "37957"
+    },
+    "contact": {
+        "phone": "220-739-5742x915",
+        "servicePhone": "800656039"
+    },
+    "birthday": "1937-25-08",
+    "ip": "9.126.125.21",
+    "foo": "bar",
+    "profile": {
+        "about": "Realize about which guy security compare. Finish system design. Must live evening scene suffer.\nBecause them particularly step street maintain. Stock her staff want coach bad.",
+        "bio": "Challenge fear her center thousand myself. Bit drug institution letter into. Debate area off performance few development letter."
+    },
+    "currency": [
+        "BND",
+        "Brunei dollar"
+    ]
+}
