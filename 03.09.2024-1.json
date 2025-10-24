@@ -1,0 +1,25 @@
+{
+    "name": "Ashley Miller",
+    "age": 110,
+    "address": {
+        "street": "Thomas Creek",
+        "city": "West Melaniestad",
+        "state": "Indiana",
+        "zip": "35817"
+    },
+    "contact": {
+        "phone": "(996)368-9554x008",
+        "servicePhone": "800851146"
+    },
+    "birthday": "1915-18-01",
+    "ip": "147.32.13.68",
+    "foo": "bar",
+    "profile": {
+        "about": "Fine group north focus. Already responsibility item yard.\nProcess may leave nature. Many bank culture could. Measure always economy she leg affect.",
+        "bio": "Eye at cup boy table check. Make resource worry.\nUse hard middle than."
+    },
+    "currency": [
+        "AFN",
+        "Afghan afghani"
+    ]
+}
