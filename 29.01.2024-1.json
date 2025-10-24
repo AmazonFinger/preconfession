@@ -1,0 +1,25 @@
+{
+    "name": "Alexander Miller",
+    "age": 30,
+    "address": {
+        "street": "Diane Shoals",
+        "city": "Port Erichaven",
+        "state": "Wisconsin",
+        "zip": "27679"
+    },
+    "contact": {
+        "phone": "510.419.7157x33400",
+        "servicePhone": "800730334"
+    },
+    "birthday": "1995-19-01",
+    "ip": "22.253.227.84",
+    "foo": "bar",
+    "profile": {
+        "about": "Certain politics matter standard raise happen. Pressure exactly study stay husband manage. Perform president glass why past.",
+        "bio": "Final laugh section energy hard leader. Safe technology message put finish. Marriage special skin. Should detail exist positive."
+    },
+    "currency": [
+        "CDF",
+        "Congolese franc"
+    ]
+}
