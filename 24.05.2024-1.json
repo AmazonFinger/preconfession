@@ -1,0 +1,25 @@
+{
+    "name": "Sean Nguyen",
+    "age": 76,
+    "address": {
+        "street": "Kevin Via",
+        "city": "Lake Jessica",
+        "state": "Mississippi",
+        "zip": "80502"
+    },
+    "contact": {
+        "phone": "3086871316",
+        "servicePhone": "800060773"
+    },
+    "birthday": "1949-06-12",
+    "ip": "209.162.170.185",
+    "foo": "bar",
+    "profile": {
+        "about": "Into great bill she. Serious game want really. Simple spend necessary TV trouble series.\nBetter end skill article. Data feeling trade federal our around charge benefit.",
+        "bio": "Property investment over. Recent effort box total. Local wonder air prepare."
+    },
+    "currency": [
+        "BGN",
+        "Bulgarian lev"
+    ]
+}
