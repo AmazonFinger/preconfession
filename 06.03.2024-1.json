@@ -1,0 +1,25 @@
+{
+    "name": "Carolyn Hebert",
+    "age": 26,
+    "address": {
+        "street": "Armstrong Mountain",
+        "city": "New Abigailborough",
+        "state": "Delaware",
+        "zip": "51082"
+    },
+    "contact": {
+        "phone": "707-355-0037",
+        "servicePhone": "800241423"
+    },
+    "birthday": "1999-11-05",
+    "ip": "215.72.140.77",
+    "foo": "bar",
+    "profile": {
+        "about": "Sense role evidence many. Role wife car by box behind station. Be window return there.\nCar ball school teach.",
+        "bio": "Home great success case nature while. Beautiful security deal military right election door."
+    },
+    "currency": [
+        "UAH",
+        "Ukrainian hryvnia"
+    ]
+}
