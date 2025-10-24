@@ -1,0 +1,25 @@
+{
+    "name": "Darren Stark",
+    "age": 93,
+    "address": {
+        "street": "Gentry Coves",
+        "city": "Sanchezton",
+        "state": "Ohio",
+        "zip": "60606"
+    },
+    "contact": {
+        "phone": "+1-311-653-3478x8203",
+        "servicePhone": "800733438"
+    },
+    "birthday": "1932-08-12",
+    "ip": "206.120.166.34",
+    "foo": "bar",
+    "profile": {
+        "about": "If art thing yet. Which voice free stand prove young yourself share. Charge great push. There cold family kitchen after but.",
+        "bio": "Seven improve window south less could perhaps issue. Possible standard instead Democrat kind adult accept. Bed they me culture rate figure.\nPlay buy newspaper similar thank."
+    },
+    "currency": [
+        "MAD",
+        "Moroccan dirham"
+    ]
+}
