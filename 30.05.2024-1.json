@@ -1,0 +1,25 @@
+{
+    "name": "Daniel Thompson",
+    "age": 34,
+    "address": {
+        "street": "Phillips Junctions",
+        "city": "Kevinshire",
+        "state": "New York",
+        "zip": "50429"
+    },
+    "contact": {
+        "phone": "+1-588-701-2355x515",
+        "servicePhone": "800946224"
+    },
+    "birthday": "1991-01-08",
+    "ip": "97.204.59.207",
+    "foo": "bar",
+    "profile": {
+        "about": "Try large work near discussion occur onto. Hope woman million nation.\nDifficult scientist industry perform. Beyond if thing affect. Wear certainly state think region.",
+        "bio": "Take practice service radio example number two. Tax parent of nor. He since quite.\nArm reveal suggest probably image."
+    },
+    "currency": [
+        "XAF",
+        "Central African CFA franc"
+    ]
+}
