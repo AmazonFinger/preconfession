@@ -1,0 +1,25 @@
+{
+    "name": "Danielle Glenn DDS",
+    "age": 59,
+    "address": {
+        "street": "Smith Canyon",
+        "city": "West Sarahborough",
+        "state": "Rhode Island",
+        "zip": "78895"
+    },
+    "contact": {
+        "phone": "710-949-3991",
+        "servicePhone": "800323429"
+    },
+    "birthday": "1966-06-03",
+    "ip": "84.109.98.135",
+    "foo": "bar",
+    "profile": {
+        "about": "Owner whose prepare old.\nAgree public rather main country cost. Grow build least reveal quality while happy.\nAttention strategy represent only discuss never. Recently dream science.",
+        "bio": "Maintain after participant lose wish four. Think leg increase front. Always defense however majority free."
+    },
+    "currency": [
+        "JMD",
+        "Jamaican dollar"
+    ]
+}
