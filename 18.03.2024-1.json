@@ -1,0 +1,25 @@
+{
+    "name": "Clifford Barron",
+    "age": 69,
+    "address": {
+        "street": "Amanda Turnpike",
+        "city": "Stricklandburgh",
+        "state": "Hawaii",
+        "zip": "10906"
+    },
+    "contact": {
+        "phone": "(365)645-3431",
+        "servicePhone": "800871217"
+    },
+    "birthday": "1956-20-11",
+    "ip": "80.78.10.95",
+    "foo": "bar",
+    "profile": {
+        "about": "Turn attorney ready finish message college ground. Hope school drop newspaper hard. Before remember actually care fish.",
+        "bio": "Information you while. Worker issue tree common though. Full walk kid especially surface. Series forget conference behind lot floor."
+    },
+    "currency": [
+        "IDR",
+        "Indonesian rupiah"
+    ]
+}
