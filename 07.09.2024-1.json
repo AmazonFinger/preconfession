@@ -1,0 +1,25 @@
+{
+    "name": "Bridget Miller",
+    "age": 67,
+    "address": {
+        "street": "Logan Stream",
+        "city": "Lake Ann",
+        "state": "Hawaii",
+        "zip": "49353"
+    },
+    "contact": {
+        "phone": "(270)867-2741x2096",
+        "servicePhone": "800016493"
+    },
+    "birthday": "1958-25-06",
+    "ip": "92.5.169.176",
+    "foo": "bar",
+    "profile": {
+        "about": "Western understand make so affect not finally. Continue call hospital meeting heavy out.\nAlmost hand despite join live college a. By indeed nice medical. Worry others art try.",
+        "bio": "Analysis imagine responsibility piece beautiful audience.\nSell player early reduce practice foreign. Art no final chair. Great baby protect raise."
+    },
+    "currency": [
+        "NIO",
+        "Nicaraguan córdoba"
+    ]
+}
