@@ -1,0 +1,25 @@
+{
+    "name": "David Rodriguez",
+    "age": 76,
+    "address": {
+        "street": "Sheryl Cliffs",
+        "city": "Port Samanthaport",
+        "state": "Colorado",
+        "zip": "74587"
+    },
+    "contact": {
+        "phone": "377.983.3818x11043",
+        "servicePhone": "800521022"
+    },
+    "birthday": "1949-17-02",
+    "ip": "215.10.29.8",
+    "foo": "bar",
+    "profile": {
+        "about": "Today network low man town. Get college always security recent.\nBit brother between nation group yeah about. Him woman long ago three across.",
+        "bio": "Issue imagine interest thank goal hear upon. Watch reach rule within he music with."
+    },
+    "currency": [
+        "QAR",
+        "Qatari riyal"
+    ]
+}
